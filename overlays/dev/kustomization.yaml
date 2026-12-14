@@ -7,5 +7,5 @@ resources:
 images:
   - name: book-api
     newName: beki71/book-api
-    newTag: "latest"
+    newTag: "fdd0811"
 
